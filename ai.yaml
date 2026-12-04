@@ -57,12 +57,7 @@ payload:
   - DOMAIN-SUFFIX,flow.google
 
 
-  # ========================================
-  # Google 原有补充规则
-  # ========================================
 
-  - DOMAIN-KEYWORD,googleapis
-  - DOMAIN-SUFFIX,us-central1.run.app
 
 
   # ========================================
