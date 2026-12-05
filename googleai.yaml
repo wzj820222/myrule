@@ -59,19 +59,20 @@ payload:
 
 
   # ========================================
-  # Google Jules / Stitch / Flow
+  # Google Jules / Stitch / Flow / Flow Music / Labs
   # ========================================
 
   - DOMAIN-SUFFIX,jules.google.com
   - DOMAIN-SUFFIX,stitch.withgoogle.com
   - DOMAIN-SUFFIX,flow.google
+  - DOMAIN-SUFFIX,flowmusic.app
+  - DOMAIN-SUFFIX,labs.google
 
 
   # ========================================
   # Google AI 其他补充服务
   # ========================================
 
-  - DOMAIN-SUFFIX,labs.google
   - DOMAIN-SUFFIX,opal.google
   - DOMAIN-SUFFIX,colab.research.google.com
   - DOMAIN-SUFFIX,colab.google
