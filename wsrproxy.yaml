@@ -4,3 +4,6 @@ payload:
 
 
   - DOMAIN-SUFFIX,1688848.xyz
+  - DOMAIN,z.1g.pw
+
+  - IP-CIDR,5.175.220.0/24
