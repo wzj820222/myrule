@@ -1,6 +1,10 @@
 payload:
 
 
+#cc
+
+  - DOMAIN-SUFFIX,ccisp.eu.org
+
 
 #yezi
   - DOMAIN-SUFFIX,yezi.my
